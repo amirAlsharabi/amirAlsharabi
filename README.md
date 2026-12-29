@@ -39,6 +39,8 @@ A full-stack inventory and invoicing system with separate Admin and Staff access
 
 **Technologies:** React, React Router, Vite, Axios, Node.js, Express, MongoDB, Mongoose, JavaScript.
 
+🔗 **Live:** [makhazan.netlify.app](https://makhazan.netlify.app/)
+
 ---
 
 ### 🚗 DARBI — Driving Training Management Platform
