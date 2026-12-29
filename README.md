@@ -5,20 +5,18 @@
 </p>
 
 <p align="center">
-  <em>I build mobile and web applications that solve practical problems.</em><br />
-  <em>Interested in clean architecture, backend integration, and user-focused software.</em>
+  <em>I build mobile and web applications using modern development technologies.</em>
+  <em>I'm interested in creating reliable, maintainable, and user-focused software solutions.</em>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 BSc in Information Technology – Information Systems, University of Bahrain.
-- 📱 Developed cross-platform mobile applications using Flutter and Dart.
-- 🌐 Build full-stack web applications with React, Node.js, Express, and MongoDB.
-- 💼 Completed a Mobile App Developer internship at Aman Soft in Riyadh, Saudi Arabia.
-- 🧑‍💻 Software Engineering Bootcamp Fellow at General Assembly, Bahrain.
-- 🌱 Always learning, building, and improving my software engineering skills.
+- 🎓 BSc in Information Systems from the University of Bahrain.
+- 📱 Mobile application development experience with Flutter and Dart.
+- 🌐 Full-stack development experience with React, Node.js, Express, and MongoDB.
+- 💼 Former Mobile App Developer Intern at Aman Soft, Riyadh, Saudi Arabia.
 
 ---
 
@@ -26,82 +24,42 @@
 
 ### 📦 Makhzan — Inventory & Invoicing Management System
 
-A full-stack inventory and invoicing system with separate Admin and Staff access, built to support everyday product and sales operations.
+A full-stack inventory and invoicing management system with role-based access for Admin and Staff, designed to support product, stock, and sales operations.
 
 #### Highlights
 
-- Role-based access for Admin and Staff.
-- Real-time product search and multi-filter views.
-- Automatic SKU generation and live profit-margin previews.
-- Product management with image uploads.
-- Stock-validated invoice creation and customer quick-add.
-- Downloadable A4 PDF receipts.
+- Role-based access for Admin and Staff
+- Real-time product search and multi-filter views
+- Automatic SKU generation and live profit-margin previews
+- Product management with image uploads
+- Stock-validated invoice creation with quick-add customer modals
+- Downloadable A4 PDF receipts
 
 **Technologies:** React, React Router, Vite, Axios, Node.js, Express, MongoDB, Mongoose, JavaScript.
 
-🔗 **Live:** [makhazan.netlify.app](https://makhazan.netlify.app/)
+🔗 **Live:** https://makhazan.netlify.app
 
-🖥️ **Frontend:** [Makhzan-FrontEnd](https://github.com/Mohamed-ABannai/Makhzan-FrontEnd)  
-⚙️ **Backend:** [Makhzan-BACKEND](https://github.com/Mohamed-ABannai/Makhzan-BACKEND)
+📂 **Frontend:** https://github.com/Mohamed-ABannai/Makhzan-FrontEnd
+
+📂 **Backend:** https://github.com/Mohamed-ABannai/Makhzan-BACKEND
 
 ---
 
-### 🚗 DARBI — Driving Training Management Platform
+### 🧶 Carpet Haven — E-commerce Platform
 
-A full-stack driving training platform that helps learners discover instructors, organize lessons, and follow their training progress.
+A full-stack carpet e-commerce platform supporting ready-made and custom-cut orders, with dynamic pricing and order management.
 
 #### Highlights
 
-- Role-based access and a dedicated Learner Portal.
-- Instructor discovery and training plan management.
-- Lesson scheduling and 22-hour progress tracking.
-- PDF invoice generation.
-- Instructor reviews.
+- Ready-made and custom-cut carpet ordering
+- Live pricing calculator based on room dimensions
+- Add-on services for border edging and home installation
+- Product management with image uploads
+- Order status tracking
 
-**Technologies:** React, React Router, Vite, Axios, Node.js, Express, MongoDB, JWT, CSS.
+**Technologies:** Node.js, Express, MongoDB, Mongoose, EJS, Multer, Express-Session, JavaScript, HTML, CSS.
 
----
-
-### 🧶 Carpet Haven — Carpet E-commerce Platform
-
-A full-stack e-commerce platform for ready-made and custom-cut carpets, with flexible ordering and dynamic pricing.
-
-#### Highlights
-
-- Ready-made and custom-cut carpet orders.
-- Live pricing based on room dimensions.
-- Optional border edging and home installation services.
-- Product management with image uploads.
-- Order status tracking.
-
-**Technologies:** Node.js, Express, MongoDB, Mongoose, EJS, JavaScript, HTML, CSS.
-
-📂 **Repository:** [Carpet-Shop](https://github.com/amirAlsharabi/Carpet-Shop)
-
----
-
-### 📱 AIID — Caregiver Support Mobile Application
-
-A cross-platform mobile application designed to support caregivers in monitoring individuals with intellectual disabilities.
-
-#### Highlights
-
-- Authentication and real-time database integration.
-- Appointment management.
-- GPS tracking and emergency alerts.
-- AI-assisted features.
-
-**Technologies:** Flutter, Dart, Supabase.
-
----
-
-### ⚓ Battleship — Browser Game
-
-An interactive browser-based Battleship game featuring dynamic DOM manipulation and a CSS Grid board layout.
-
-**Technologies:** HTML, CSS, JavaScript.
-
-📂 **Repository:** [Battleship-Game](https://github.com/amirAlsharabi/Battleship-Game)
+🔗 **Repository:** https://github.com/amirAlsharabi/Carpet-Shop
 
 ---
 
@@ -110,67 +68,34 @@ An interactive browser-based Battleship game featuring dynamic DOM manipulation 
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=dart,js,java,python,php,html,css" alt="Dart, JavaScript, Java, Python, PHP, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=dart,js,java,python,php,html,css" />
 </p>
 
-### Mobile & Frontend
+### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,react" alt="Flutter and React" />
-</p>
-
-### Backend & Frameworks
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django" alt="Node.js, Express, Django" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django" />
 </p>
 
 ### Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase" alt="MySQL, MongoDB, PostgreSQL, Supabase" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase" />
 </p>
 
-### Tools & Technologies
+### Tools & Cloud
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode" />
 </p>
-
----
-
-## 💼 Experience
-
-**Mobile App Developer Intern — Aman Soft**  
-*Riyadh, Saudi Arabia | March 2026 – May 2026*
-
-- Developed the mobile version of Aman Soft's ERP and Business System using Flutter and Dart.
-- Implemented state management with GetX and applied MVC architecture.
-- Integrated backend services using Dio and OData APIs.
-- Collaborated on-site with the development team.
-
-**Software Engineering Bootcamp Fellow — General Assembly**  
-*Bahrain | July 2026 – December 2026*
-
-- Currently undergoing an intensive, career-focused full-stack development program.
-- Gaining hands-on experience with modern frontend frameworks, backend technologies, and API integration.
-
----
-
-## 🌍 Languages
-
-- Arabic — Native
-- English — Fluent
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=amirAlsharabi">
-    <img height="170" src="https://www.gitskins.com/api/section/stats?username=amirAlsharabi&amp;theme=github-dark&amp;mode=dark" alt="GitHub statistics" />
-  </a>
-  <img height="170" src="https://www.gitskins.com/api/section/stack?username=amirAlsharabi&amp;theme=github-dark&amp;mode=dark" alt="Most used technologies" />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=amirAlsharabi"><img height="170" src="https://www.gitskins.com/api/section/stats?username=amirAlsharabi&amp;theme=github-dark&amp;mode=dark" /></a>
+  <img height="170" src="https://www.gitskins.com/api/section/stack?username=amirAlsharabi&amp;theme=github-dark&amp;mode=dark" />
 </p>
 
 ---
@@ -179,12 +104,12 @@ An interactive browser-based Battleship game featuring dynamic DOM manipulation 
 
 <p align="center">
   <a href="mailto:amiralsharabi2@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
+    <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
 </p>
 
 <p align="center">
-  <em>Always happy to connect, collaborate, and build something meaningful through technology. 🚀</em>
+  <em>Always excited to connect, collaborate, and build something meaningful through technology. 🚀</em>
 </p>
 
-<p align="center"><sub>Built with care · Thanks for visiting my profile!</sub></p>
+<p align="center"><sub>Amir · <a href="https://www.gitskins.com/readme-generator?template=community-sri-charan-machabhakthuni-eeip">Sri Charan Machabhakthuni</a> template by <a href="https://www.gitskins.com/creators/SreeCharan153">@SreeCharan153</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=amirAlsharabi">GitSkins</a></sub></p>
