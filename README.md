@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <em>I build mobile and web applications using modern development technologies.</em>
-  <em>I'm interested in creating reliable, maintainable, and user-focused software solutions.</em>
+  <em>Passionate about building mobile and web applications.</em>
+  <em>Focused on creating reliable, maintainable, and user-friendly software solutions.</em>
 </p>
 
 ---
@@ -14,9 +14,11 @@
 ## 🚀 About Me
 
 - 🎓 BSc in Information Systems from the University of Bahrain.
-- 📱 Mobile application development experience with Flutter and Dart.
-- 🌐 Full-stack development experience with React, Node.js, Express, and MongoDB.
+- 📱 Experienced in mobile application development using Flutter and Dart.
+- 🌐 Interested in full-stack development, backend technologies, and API integration.
 - 💼 Former Mobile App Developer Intern at Aman Soft, Riyadh, Saudi Arabia.
+- 🚀 Software Engineering Bootcamp Fellow at General Assembly, Bahrain.
+- 🌱 Always learning and exploring new technologies to improve my development skills.
 
 ---
 
@@ -24,24 +26,42 @@
 
 ### 📦 Makhzan — Inventory & Invoicing Management System
 
-A full-stack inventory and invoicing management system with role-based access for Admin and Staff, designed to support product, stock, and sales operations.
+A full-stack inventory and invoicing platform with role-based access for Admin and Staff, designed to simplify product management, stock control, and business invoicing.
 
 #### Highlights
 
-- Role-based access for Admin and Staff
-- Real-time product search and multi-filter views
-- Automatic SKU generation and live profit-margin previews
-- Product management with image uploads
-- Stock-validated invoice creation with quick-add customer modals
-- Downloadable A4 PDF receipts
+- Role-based access for Admin and Staff.
+- Real-time product search and multi-filter views.
+- Automatic SKU generation and live profit-margin previews.
+- Product management with image uploads.
+- Stock-validated invoice creation with quick-add customer modals.
+- Downloadable A4 PDF receipts.
 
 **Technologies:** React, React Router, Vite, Axios, Node.js, Express, MongoDB, Mongoose, JavaScript.
 
-🔗 **Live:** https://makhazan.netlify.app
+🔗 **Live:** https://makhazan.netlify.app/
 
-📂 **Frontend:** https://github.com/Mohamed-ABannai/Makhzan-FrontEnd
+🖥️ **Frontend:** https://github.com/Mohamed-ABannai/Makhzan-FrontEnd
 
-📂 **Backend:** https://github.com/Mohamed-ABannai/Makhzan-BACKEND
+⚙️ **Backend:** https://github.com/Mohamed-ABannai/Makhzan-BACKEND
+
+---
+
+### 🚗 DARBI — Driving Training Management Platform
+
+A full-stack driving training management platform with role-based access, designed to connect learners with instructors and help manage training plans, lessons, and progress.
+
+#### Highlights
+
+- Learner Portal for instructor discovery.
+- Training plan management and lesson scheduling.
+- 22-hour progress tracking.
+- PDF invoice generation.
+- Instructor reviews.
+
+**Technologies:** React, React Router, Vite, Axios, Node.js, Express, MongoDB, JWT, CSS.
+
+📂 **Repository:** [Explore my GitHub repositories](https://github.com/amirAlsharabi?tab=repositories)
 
 ---
 
@@ -51,15 +71,46 @@ A full-stack carpet e-commerce platform supporting ready-made and custom-cut ord
 
 #### Highlights
 
-- Ready-made and custom-cut carpet ordering
-- Live pricing calculator based on room dimensions
-- Add-on services for border edging and home installation
-- Product management with image uploads
-- Order status tracking
+- Ready-made and custom-cut carpet ordering.
+- Live pricing calculator based on room dimensions.
+- Add-on services for border edging and home installation.
+- Product management with image uploads.
+- Order status tracking.
 
 **Technologies:** Node.js, Express, MongoDB, Mongoose, EJS, Multer, Express-Session, JavaScript, HTML, CSS.
 
-🔗 **Repository:** https://github.com/amirAlsharabi/Carpet-Shop
+📂 **Repository:** https://github.com/amirAlsharabi/Carpet-Shop
+
+---
+
+### 📱 AIID — Caregiver Support Mobile Application
+
+A cross-platform mobile application designed to support caregivers in monitoring individuals with intellectual disabilities.
+
+#### Highlights
+
+- User authentication and real-time database integration.
+- Appointment management.
+- GPS tracking and emergency alerts.
+- AI-assisted features.
+
+**Technologies:** Flutter, Dart, Supabase.
+
+---
+
+### ⚓ Battleship — Browser Game
+
+An interactive browser-based Battleship game featuring dynamic DOM manipulation and a CSS Grid board layout.
+
+#### Highlights
+
+- Interactive browser-based gameplay.
+- Dynamic DOM manipulation.
+- CSS Grid board layout.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+📂 **Repository:** https://github.com/amirAlsharabi/Battleship-Game
 
 ---
 
@@ -68,7 +119,13 @@ A full-stack carpet e-commerce platform supporting ready-made and custom-cut ord
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=dart,js,java,python,php,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,js,java,php,html,css" />
+</p>
+
+### Mobile & Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,react" />
 </p>
 
 ### Backend
@@ -86,7 +143,7 @@ A full-stack carpet e-commerce platform supporting ready-made and custom-cut ord
 ### Tools & Cloud
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
 </p>
 
 ---
@@ -103,6 +160,10 @@ A full-stack carpet e-commerce platform supporting ready-made and custom-cut ord
 ## 🌐 Connect With Me
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  &nbsp;&nbsp;
   <a href="mailto:amiralsharabi2@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
