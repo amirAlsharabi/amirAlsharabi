@@ -41,6 +41,9 @@ A full-stack inventory and invoicing system with separate Admin and Staff access
 
 🔗 **Live:** [makhazan.netlify.app](https://makhazan.netlify.app/)
 
+🖥️ **Frontend:** [Makhzan-FrontEnd](https://github.com/Mohamed-ABannai/Makhzan-FrontEnd)  
+⚙️ **Backend:** [Makhzan-BACKEND](https://github.com/Mohamed-ABannai/Makhzan-BACKEND)
+
 ---
 
 ### 🚗 DARBI — Driving Training Management Platform
